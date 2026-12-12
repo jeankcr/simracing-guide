@@ -28,8 +28,8 @@
    "Controles y Accesorios",
    "Accesorios de Simuladores"
   ],
-  "price": 22900.0,
-  "regular_price": 22900.0,
+  "price": 21900.0,
+  "regular_price": 21900.0,
   "on_sale": false,
   "in_stock": true,
   "image": "https://www.intelec.co.cr/wp-content/uploads/2026/01/943-000435.webp",
@@ -1020,8 +1020,8 @@
    "Controles y Accesorios",
    "Accesorios de Simuladores"
   ],
-  "price": 125500.0,
-  "regular_price": 125500.0,
+  "price": 120000.0,
+  "regular_price": 120000.0,
   "on_sale": false,
   "in_stock": true,
   "image": "https://www.intelec.co.cr/wp-content/uploads/2026/09/941-0003212.webp",
@@ -1351,9 +1351,9 @@
    "Simuladores",
    "Bundles"
   ],
-  "price": 304500.0,
+  "price": 240000.0,
   "regular_price": 304500.0,
-  "on_sale": false,
+  "on_sale": true,
   "in_stock": true,
   "image": "https://www.intelec.co.cr/wp-content/uploads/2025/11/941-000265.jpg",
   "summary": "",
