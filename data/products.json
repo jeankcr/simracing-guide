@@ -307,6 +307,24 @@
   "description": ""
  },
  {
+  "id": 308170,
+  "name": "MOZA ACCESORIO – KIT DE RENDIMIENTO  – CRP2",
+  "sku": "RS069",
+  "url": "https://www.intelec.co.cr/moza-accesorio-kit-de-rendimiento-crp2/",
+  "type": "simple",
+  "brand": "Moza",
+  "categories": [
+   "Accesorios de Simuladores"
+  ],
+  "price": 19000.0,
+  "regular_price": 19000.0,
+  "on_sale": false,
+  "in_stock": true,
+  "image": "https://www.intelec.co.cr/wp-content/uploads/2025/01/RS069.webp",
+  "summary": "",
+  "description": "Kit de rendimiento MOZA CRP2: mejore su experiencia de frenado\nEl kit de rendimiento MOZA CRP2 está diseñado para llevar tu simulación de carreras al siguiente nivel. Este kit ofrece una amplia gama de componentes para personalizar la sensación de frenado de tus pedales CRP2, lo que te permite replicar las características de frenado brusco de los autos de carrera de primer nivel, como F1 y F2.\nCaracterísticas principales:\nconfiguraciones de sensación de pedal: una amplia gama de opciones para adaptar la experiencia de frenado a tus preferencias.\nFrenado lineal: los resortes incluidos proporcionan una respuesta de frenado lineal para un control preciso.\nRecorrido mínimo del pedal: el bloque de aluminio minimiza el recorrido del pedal para un frenado rápido y con capacidad de respuesta.\nFácil personalización: Instalación y ajuste sencillos.\nEl kit incluye:\n10 Resortes: Una variedad de tensiones de resorte para ajustar la fuerza de frenado.\n8 bloques de amortiguación: personaliza la sensación y el recorrido del pedal.\n4 bloques de aluminio: minimizan el recorrido del pedal para una respuesta ultrarrápida."
+ },
+ {
   "id": 381257,
   "name": "MOZA ACCESORIO – MBOOSTER PEDAL ACTIVO",
   "sku": "RS076",
@@ -1138,25 +1156,6 @@
   "description": "Simagic\nPedales SIMAGIC P500\nPedales ajustables para simulación de carreras\nLos SIMAGIC P500 son pedales modulares de dos unidades para simulación de carreras, con freno equipado con celda de carga de 100 kg y sensores Hall. Se conectan por USB a PC o a una base SIMAGIC, permiten ajustar posición, ángulo, linealidad y resistencia, e incluyen resortes y accesorios de montaje para configurar el conjunto en un rig.\n100 kg Celda de carga\n12 bits Resolución\n3,8 kg Peso neto\nImagen ilustrativa\n01\nCelda de carga de 100 kg para el freno\n02\nSensores Hall en acelerador y freno\n03\nConexión USB para PC y bases SIMAGIC\n04\nÁngulo, posición y linealidad ajustables\nDISEÑO. TECNOLOGÍA. EXPERIENCIA.\nCada detalle cuenta.\nImagen ilustrativa\n01 Control de frenado\nFrenado progresivo con celda de carga\nEl freno incorpora una celda de carga de 100 kg junto con sensor Hall, permitiendo controlar la presión de frenado en lugar de depender únicamente del recorrido. La respuesta puede ajustarse según la configuración del simulador y las preferencias de manejo.\nImagen ilustrativa\n02 Ergonomía\nConfigura la posición de cada pedal\nLa posición, el ángulo y la altura de las placas pueden adaptarse al espacio disponible y a la postura de conducción. Esto facilita integrar los pedales en distintos rigs de simulación, siempre que queden correctamente fijados antes de usarlos.\n03 Personalización\nAjusta la resistencia a tu estilo\nEl P500 incluye varios resortes y elementos de ajuste para modificar la sensación de resistencia. Así puedes buscar una respuesta más suave o firme en función del tipo de simulación y del estilo de conducción.\n04 Construcción\nEstructura sólida para tu simulador\nSu estructura combina aleación de aluminio fundido con mecanizado CNC de precisión. La configuración P500 de dos pedales tiene dimensiones de 330,4 × 355,1 × 209,3 mm y un peso neto de 3,8 kg, según el manual oficial.\nEN DETALLE\nEspecificaciones.\nIdentidad del producto\nModelo:\nP500\nMarca:\nSimagic\nConfiguración:\nP500\nSensores y conexión\nResolución:\n12 bits / 4096\nCelda de carga:\n100 kg\nSensores del freno:\nHall + celda de carga\nAcelerador:\nSensor Hall\nConexión:\nUSB\nAjustes y medidas\nAjuste mecánico:\nÁngulo y posición\nLinealidad ajustable:\nSí\nFuerza de frenado ajustable:\nSí\nResistencia ajustable:\nSí\nDimensiones:\n330,4 × 355,1 × 209,3 mm\nPeso neto:\n3,8 kg\nConstrucción y expansión\nPlacas de pedal:\nAleación de aluminio CNC anodizado\nCompatibilidad de conexión:\nPC y bases SIMAGIC\nAccesorios opcionales:\nP-HPR y P-HPR Neo\nMódulo clutch opcional:\nC-P500\nContenido confirmado\nContenido principal:\nPedales, resortes, caja de control, cable, cable USB y kit de instalación\nAccesorios incluidos:\nSoportes, tornillería, arandelas, herramientas y grasa\nIDEAL PARA\nHecho para tu día a día.\nSimulación de carreras en PC Usuarios que buscan un freno con celda de carga Configuraciones con bases de volante SIMAGIC Rigs que requieren ajuste de posición y resistencia\nANTES DE ELEGIR\nPreguntas frecuentes.\n¿Qué sensor utiliza el freno del SIMAGIC P500?\nEl freno combina un sensor de ángulo Hall con una celda de carga de hasta 100 kg para registrar la acción del pedal con mayor precisión.\n¿Se puede conectar directamente a una computadora?\nSí. El manual oficial indica conexión USB compatible con PC y bases de volante SIMAGIC.\n¿Es posible ajustar la posición y resistencia de los pedales?\nSí. Permite ajustar el ángulo, la posición, la linealidad y la fuerza de frenado. También incluye diferentes resortes para modificar la sensación de resistencia.\n¿El módulo de clutch está incluido?\nNo en la configuración P500 de dos pedales. El C-P500 aparece como un módulo de clutch opcional.\ni Las imágenes son de uso ilustrativo y pueden no corresponder exactamente al producto (color, accesorios, empaque o versión). La información se preparó con fuentes del fabricante y puede contener errores o cambiar sin previo aviso. Ante cualquier duda, consúltanos antes de comprar."
  },
  {
-  "id": 263189,
-  "name": "RACING SHIFTER HORI – 7 VELOCIDADES – PC",
-  "sku": "HPC-042U",
-  "url": "https://www.intelec.co.cr/shifter-elite-hori-racing1/",
-  "type": "simple",
-  "brand": "Hori",
-  "categories": [
-   "Controles y Accesorios",
-   "Accesorios de Simuladores"
-  ],
-  "price": 43500.0,
-  "regular_price": 56100.0,
-  "on_sale": true,
-  "in_stock": true,
-  "image": "https://www.intelec.co.cr/wp-content/uploads/2024/08/HPC-042U.png",
-  "summary": "",
-  "description": "Volantes de carreras que se han probado y confirmado que funcionan con la palanca de cambios de 7 velocidades\n* Es posible que aún no estén disponibles con algún software.\nHORI Racing Wheel APEX\nHORI Racing Wheel Overdrive\nLogitech G29\nLogitech G923\nThrustmaster TMX\nThrustmaster T248"
- },
- {
   "id": 263865,
   "name": "SILLA PARA SIMULADOR COOLER MASTER RACING DYN X DYNAMIC",
   "sku": "IXM-RS1-KB-NN-1",
@@ -1276,7 +1275,7 @@
    "Simuladores",
    "Bundles"
   ],
-  "price": 299000.0,
+  "price": 279500.0,
   "regular_price": 499500.0,
   "on_sale": true,
   "in_stock": true,
